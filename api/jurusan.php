@@ -199,4 +199,8 @@ switch($method) {
         break;
     default:
         sendResponse(false, "metode not allowed", null, 405);
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> e822136b420585a386e4dd3678a23c7cb18d0546
